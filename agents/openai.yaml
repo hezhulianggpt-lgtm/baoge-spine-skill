@@ -1,0 +1,4 @@
+interface:
+  display_name: "宝哥 Spine 动画生成"
+  short_description: "完整姿态逐帧生成、Spine 3.8打包与Cocos实际播放验收"
+  default_prompt: "使用 $baoge-spine-skill 制作这套角色动画，保留原动作接口并交付可运行的Spine资源和整套预览。"

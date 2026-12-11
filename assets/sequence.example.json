@@ -1,0 +1,14 @@
+{
+  "source": "source.json",
+  "output": "build",
+  "name": "character",
+  "parentBone": "root",
+  "placement": [0, 0],
+  "unitsPerPixel": 0.2,
+  "atlas": {"cell": 256, "columns": 4, "padding": 6, "maxSize": 4096},
+  "animations": {
+    "run-front": {"direction": "front", "sheet": "run-front.png", "columns": 4, "rows": 2, "loop": true},
+    "run-back": {"direction": "back", "sheet": "run-back.png", "columns": 4, "rows": 2, "loop": true},
+    "hide-front": {"state": true, "hideDirections": ["front"]}
+  }
+}
